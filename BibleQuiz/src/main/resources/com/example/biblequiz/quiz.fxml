@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="450.0" prefWidth="587.0" xmlns="http://javafx.com/javafx/11.0.14-internal" style="-fx-background-color: white; -fx-background-radius: 32px; -fx-border-radius: 32px;" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.biblequiz.QuizController">
+   <children>
+      <Label fx:id="questionNumber" layoutX="43.0" layoutY="20.0" prefHeight="25.0" prefWidth="300.0" text="Question 1 of 15" textFill="#666666">
+         <font>
+            <Font name="Open Sans Semibold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="timerLabel" layoutX="450.0" layoutY="20.0" prefHeight="25.0" prefWidth="100.0" text="Time: 30" textFill="#FF6B6B" alignment="CENTER_RIGHT">
+         <font>
+            <Font name="Open Sans Bold" size="16.0" />
+         </font>
+      </Label>
+      <Label fx:id="question" layoutX="43.0" layoutY="56.0" prefHeight="89.0" prefWidth="500.0" text="Loading question..." wrapText="true">
+         <font>
+            <Font name="Open Sans Semibold" size="18.0" />
+         </font>
+      </Label>
+      <Button fx:id="opt1" layoutX="43.0" layoutY="168.0" mnemonicParsing="false" onAction="#opt1clicked" prefHeight="57.0" prefWidth="236.0" style="-fx-background-color: dodgerblue; -fx-background-radius: 10px; -fx-border-radius: 10px;" text="Option A" textFill="WHITE" wrapText="true">
+         <font>
+            <Font name="Open Sans Semibold" size="16.0" />
+         </font>
+      </Button>
+      <Button fx:id="opt2" layoutX="300.0" layoutY="168.0" mnemonicParsing="false" onAction="#opt2clicked" prefHeight="57.0" prefWidth="236.0" style="-fx-background-color: dodgerblue; -fx-background-radius: 10px; -fx-border-radius: 10px;" text="Option B" textFill="WHITE" wrapText="true">
+         <font>
+            <Font name="Open Sans Semibold" size="16.0" />
+         </font>
+      </Button>
+      <Button fx:id="opt3" layoutX="43.0" layoutY="241.0" mnemonicParsing="false" onAction="#opt3clicked" prefHeight="57.0" prefWidth="236.0" style="-fx-background-color: dodgerblue; -fx-background-radius: 10px; -fx-border-radius: 10px;" text="Option C" textFill="WHITE" wrapText="true">
+         <font>
+            <Font name="Open Sans Semibold" size="16.0" />
+         </font>
+      </Button>
+      <Button fx:id="opt4" layoutX="300.0" layoutY="241.0" mnemonicParsing="false" onAction="#opt4clicked" prefHeight="57.0" prefWidth="236.0" style="-fx-background-color: dodgerblue; -fx-background-radius: 10px; -fx-border-radius: 10px;" text="Option D" textFill="WHITE" wrapText="true">
+         <font>
+            <Font name="Open Sans Semibold" size="16.0" />
+         </font>
+      </Button>
+      <ProgressBar fx:id="progressBar" layoutX="43.0" layoutY="320.0" prefHeight="18.0" prefWidth="500.0" progress="0.0" />
+      <Label fx:id="scoreLabel" layoutX="43.0" layoutY="350.0" prefHeight="25.0" prefWidth="200.0" text="Score: 0/15" textFill="#333333">
+         <font>
+            <Font name="Open Sans Semibold" size="14.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
